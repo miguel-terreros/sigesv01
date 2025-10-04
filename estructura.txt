@@ -1,0 +1,28 @@
+/proyecto/
+├── index.php
+├── conexion.php
+├── login.php
+├── logout.php
+├── assets/                → (JS, CSS, imágenes)
+│   ├── css/
+│   ├── js/
+│   └── img/
+├── seguridad/             → Módulo de usuarios y niveles
+│   └── usuarios.php
+├── farmacia/
+│   └── productos.php
+├── facturacion/
+│   └── comprobantes.php
+├── caja/
+│   └── movimientos.php
+├── admision/
+│   └── pacientes.php
+├── laboratorio/
+│   └── examenes.php
+├── imagenologia/
+│   └── estudios.php
+├── modulos/
+│   └── menu.php
+├── includes/              → (cabeceras, pie, validaciones comunes)
+│   ├── header.php
+│   └── footer.php

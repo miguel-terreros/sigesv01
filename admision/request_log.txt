@@ -1,0 +1,25 @@
+Array
+(
+    [origen] => agenda
+    [ci_fechacita] => 2025-08-23
+    [ci_horatencion] => 08:00
+    [ci_orden] => 3
+    [ci_medico] => 001
+    [ci_turno] => 001
+    [ci_programacion] => 00000002
+    [ci_cuenta] => 
+    [ci_servicio] => 001
+    [ci_iafas] => 3
+    [ci_tipopac] => 00002
+    [ci_consultorio] => 001
+    [ci_buscar] => 45663425
+    [ci_numhis] => 0000000001
+    [ci_numdoc] => 45663425
+    [ci_sexo] => M
+    [ci_edad] => 36
+    [ci_observa] => CONSULTAEXTERNA
+    [ci_paciente] => PORRAS TERREROS MIGUEL
+    [ci_titular] => DSADSADASDAS
+    [ci_observa1] => 
+    [ci_observaciones] => 
+)
